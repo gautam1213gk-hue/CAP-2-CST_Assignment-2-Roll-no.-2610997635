@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Academic Performance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Academic Performance Dashboard</h1>
+
+        <p class="intro">
+            Enter your details and marks to check your academic performance.
+        </p>
+
+        <form id="studentForm">
+
+            <h2>Student Details</h2>
+
+            <div class="details">
+
+                <div class="field">
+                    <label>Student Name</label>
+                    <input type="text" id="studentName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="field">
+                    <label>Student ID</label>
+                    <input type="number" id="studentId" placeholder="Enter student ID" required>
+                </div>
+
+                <div class="field">
+                    <label>Course</label>
+                    <select id="course" required>
+                        <option value="">Select Course</option>
+                        <option>BCA AI & ML</option>
+                        <option>BCA</option>
+                        <option>B.Tech</option>
+                        <option>BBA</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Gender</label>
+                    <div class="choice">
+                        <label><input type="radio" name="gender" value="Male" required> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                        <label><input type="radio" name="gender" value="Other"> Other</label>
+                    </div>
+                </div>
+
+            </div>
+
+            <h2>Select Subjects</h2>
+
+            <div class="choice subject-choice">
+                <label><input type="checkbox" id="subject1" checked> Python</label>
+                <label><input type="checkbox" id="subject2" checked> Mathematics</label>
+                <label><input type="checkbox" id="subject3" checked> BCPS</label>
+                <label><input type="checkbox" id="subject4" checked> CST</label>
+                <label><input type="checkbox" id="subject5" checked>Human Values</label>
+            </div>
+
+            <h2>Enter Subject Marks (Out of 100)</h2>
+
+            <div class="details">
+
+                <div class="field">
+                    <label>Python Marks</label>
+                    <input type="number" id="marks1" min="0" max="100" placeholder="Enter Python marks" required>
+                </div>
+
+                <div class="field">
+                    <label>Mathematics Marks</label>
+                    <input type="number" id="marks2" min="0" max="100" placeholder="Enter Maths marks" required>
+                </div>
+
+                <div class="field">
+                    <label>BCPS Marks</label>
+                    <input type="number" id="marks3" min="0" max="100" placeholder="Enter BCPS marks" required>
+                </div>
+                <div class="field">
+                    <label>CST Marks</label>
+                    <input type="number" id="marks3" min="0" max="100" placeholder="Enter CST marks" required>
+                </div>
+
+                <div class="field">
+                    <label>Human Values Marks</label>
+                    <input type="number" id="marks3" min="0" max="100" placeholder="Enter Human Values marks" required>
+                </div>
+
+            </div>
+
+            <button type="submit">Calculate Performance</button>
+
+            <button type="reset" class="reset-button">Reset</button>
+
+        </form>
+
+        <div id="result" class="result">
+
+            <h2>Academic Performance Result</h2>
+
+            <div id="resultDetails"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
